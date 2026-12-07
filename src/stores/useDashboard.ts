@@ -59,7 +59,14 @@ export function convertFromLocal(lc: LocalChainConfig): ChainConfig {
     };
   }
   conf.features = lc.features;
-  conf.logo = lc.logo.startsWith('http') ? lc.logo : `https://ping.pub${lc.logo}`;
+  // A local chain file may have no logo (crossfi.json has none); one missing logo must not stop
+  // every other chain from loading.
+  const logo = lc.logo ?? '';
+  if (logo === '' || logo.startsWith('http')) {
+    conf.logo = logo;
+  } else {
+    conf.logo = `https://ping.pub${logo}`;
+  }
   conf.keplrFeatures = lc.keplr_features;
   conf.keplrPriceStep = lc.keplr_price_step;
   conf.themeColor = lc.theme_color;
