@@ -4,7 +4,7 @@
   "rpc": ["http://localhost:26657"],
   "coingecko": "",
   "snapshot_provider": "",
-  "sdk_version": "0.53",
+  "sdk_version": "0.53.8",
   "coin_type": "118",
   "min_tx_fee": "5000",
   "addr_prefix": "akash",
