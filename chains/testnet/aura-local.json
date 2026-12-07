@@ -1,0 +1,20 @@
+{
+  "chain_name": "aura-local",
+  "api": ["http://localhost:1317"],
+  "rpc": ["http://localhost:26657"],
+  "coingecko": "",
+  "snapshot_provider": "",
+  "sdk_version": "0.53",
+  "coin_type": "118",
+  "min_tx_fee": "5000",
+  "addr_prefix": "akash",
+  "assets": [
+    {
+      "base": "uakt",
+      "symbol": "AKT",
+      "exponent": "6",
+      "coingecko_id": "",
+      "logo": ""
+    }
+  ]
+}
