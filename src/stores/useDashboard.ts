@@ -61,9 +61,12 @@ export function convertFromLocal(lc: LocalChainConfig): ChainConfig {
   conf.features = lc.features;
   // A local chain file may have no logo (crossfi.json has none); one missing logo must not stop
   // every other chain from loading.
+  // A logo starting with "./" is a file this explorer serves itself (public/), not one from ping.pub.
   const logo = lc.logo ?? '';
   if (logo === '' || logo.startsWith('http')) {
     conf.logo = logo;
+  } else if (logo.startsWith('./')) {
+    conf.logo = logo.slice(1);
   } else {
     conf.logo = `https://ping.pub${logo}`;
   }
