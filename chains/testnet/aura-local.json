@@ -8,10 +8,10 @@
   ],
   "coingecko": "",
   "snapshot_provider": "",
-  "sdk_version": "0.53.8",
+  "sdk_version": "0.53.9",
   "coin_type": "118",
   "min_tx_fee": "5000",
-  "addr_prefix": "akash",
+  "addr_prefix": "aura",
   "assets": [
     {
       "base": "uakt",
